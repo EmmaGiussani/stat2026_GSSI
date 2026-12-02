@@ -12,6 +12,7 @@ lectures/
   L03_monte_carlo.ipynb               (the banner gives the lecture and date)
   L04_information_measurement.ipynb
   L05_point_estimation.ipynb
+  L06_interval_estimation.ipynb
 exercises/
   01_distributions/        one folder per course topic
     ex01_<name>.ipynb      one notebook per exercise (numbering restarts in each topic)
